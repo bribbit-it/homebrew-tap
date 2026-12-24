@@ -1,0 +1,40 @@
+# Compares the formula with the signed list of the release, then installs it from this repository and
+# runs its test, on a Mac and on Linux. Public repositories run this for free, and it needs no secret.
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  signed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: The formula is the signed release
+        run: ./check-formula.sh
+
+  install:
+    needs: signed
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest, ubuntu-24.04-arm]
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_ANALYTICS: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Install and test
+        run: |
+          export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
+          brew tap-new --no-git conduiter/tap
+          cp Formula/conduiter.rb "$(brew --repository conduiter/tap)/Formula/"
+          brew style conduiter/tap/conduiter
+          brew install conduiter/tap/conduiter
+          brew test conduiter/tap/conduiter

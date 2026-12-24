@@ -1,0 +1,3 @@
+# Written by the release: who may sign one (ssh-keygen(1), "ALLOWED SIGNERS").
+release@conduiter.com namespaces="conduiter-release" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBdyJ9sIWRfewoMhs0Biqi9k2vBIJ7+R6gMaDR9gQe+0
+release@conduiter.com namespaces="conduiter-release" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINZsctTrXCsYAIQ5qtUpgaxgjOGc+ps/FHzgTpybggAZ
