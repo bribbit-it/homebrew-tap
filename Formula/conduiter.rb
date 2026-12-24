@@ -1,7 +1,7 @@
 class Conduiter < Formula
   desc "Send files straight from one computer to another"
   homepage "https://conduiter.com"
-  version "0.1.5"
+  version "0.1.6"
   license :cannot_represent # not open source
 
   on_macos do
@@ -9,18 +9,18 @@ class Conduiter < Formula
 
     on_arm do
       url "https://conduiter.com/download/cli/conduiter-#{version}-macos-arm64.tar.gz"
-      sha256 "b0e5868005990c56537d8a32fd3cba0747fe7567ec986a6f89f7b8060f959d73"
+      sha256 "b3b5432c2131103780b5e80ab48d39ef78b75a49444844d1fe07e88f46503503"
     end
   end
 
   on_linux do
     on_intel do
       url "https://conduiter.com/download/cli/conduiter-#{version}-linux-x86_64.tar.gz"
-      sha256 "405e568b1fd524cf76e802a6b19f4c0abdc0a7db7f16e2b2a9702dc52c929f3c"
+      sha256 "d342ce6581f3099999727cd16ecd3bdc3eeb68990de7232135ffc32bf7214eb0"
     end
     on_arm do
       url "https://conduiter.com/download/cli/conduiter-#{version}-linux-arm64.tar.gz"
-      sha256 "e7991da3642f27417b49e4856787d6bb4c78c7935281d6dc8a196e912087ac99"
+      sha256 "572d31790792c1977d57a977d5f8d1b045586d7c5d0d13777a5af834fa9643fa"
     end
   end
 
