@@ -33,8 +33,8 @@ jobs:
       - name: Install and test
         run: |
           export PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
-          brew tap-new --no-git conduiter/tap
-          cp Formula/conduiter.rb "$(brew --repository conduiter/tap)/Formula/"
-          brew style conduiter/tap/conduiter
-          brew install conduiter/tap/conduiter
-          brew test conduiter/tap/conduiter
+          brew tap-new --no-git bribbit-it/tap
+          cp Formula/bribbit.rb "$(brew --repository bribbit-it/tap)/Formula/"
+          brew style bribbit-it/tap/bribbit
+          brew install bribbit-it/tap/bribbit
+          brew test bribbit-it/tap/bribbit
