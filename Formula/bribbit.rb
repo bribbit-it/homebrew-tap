@@ -1,7 +1,7 @@
 class Bribbit < Formula
   desc "Send files straight from one computer to another"
   homepage "https://bribbit.com"
-  version "0.1.8"
+  version "0.1.9"
   license :cannot_represent # not open source
 
   on_macos do
@@ -9,18 +9,18 @@ class Bribbit < Formula
 
     on_arm do
       url "https://bribbit.com/download/cli/bribbit-#{version}-macos-arm64.tar.gz"
-      sha256 "685a6d9c514696be664a2bee0932bd3747390cb168e31daa2d2f2894558a4b81"
+      sha256 "dcca4fb840039a67b5bceb1741ab129acda2fcc5543c65fc263823902851822a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://bribbit.com/download/cli/bribbit-#{version}-linux-x86_64.tar.gz"
-      sha256 "30c466997546b67bdddd6bf1d034fdf3e15f7d860b0879163a7a70c7b78c186a"
+      sha256 "ad0e42e3b06a04a2eabe17a74be70c75f0903eaf9f31811b65dd4e02c4ec0fdb"
     end
     on_arm do
       url "https://bribbit.com/download/cli/bribbit-#{version}-linux-arm64.tar.gz"
-      sha256 "a61e29b60f284aae88b5ddcd3bc6d19d1a201cbe565d27507239d20960091e6f"
+      sha256 "b6a8244bafeec3d7fa9248babe4f181e29060a1b84376eb97e1e13f7bfc1bf1d"
     end
   end
 
